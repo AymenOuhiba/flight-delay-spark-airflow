@@ -1,0 +1,27 @@
+# Données (trop lourdes pour GitHub)
+Take_exam_data/flights.csv
+Take_exam_data/cleaned_data.parquet
+Take_exam_data/dt_model/
+
+# Credentials Kaggle (ne jamais pousser !)
+kaggle.json
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+env/
+venv/
+.venv/
+
+# Logs Airflow
+airflow-workspace/logs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
